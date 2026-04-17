@@ -49,3 +49,4 @@ class Program
         Console.WriteLine($"Дiлення: {operation(x, y)}");
     }
 }
+

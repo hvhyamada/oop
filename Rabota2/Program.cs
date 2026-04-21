@@ -1,4 +1,4 @@
-using System;
+п»їusing System;
 
 class Program
 {
@@ -6,12 +6,12 @@ class Program
 
     public static void SendEmail(string message)
     {
-        Console.WriteLine($"Email надiслано: {message}");
+        Console.WriteLine($"Email РЅР°РґiСЃР»Р°РЅРѕ: {message}");
     }
 
     public static void SendSMS(string message)
     {
-        Console.WriteLine($"SMS надiслано: {message}");
+        Console.WriteLine($"SMS РЅР°РґiСЃР»Р°РЅРѕ: {message}");
     }
 
     static void Main(string[] args)
@@ -21,6 +21,6 @@ class Program
         notify += SendEmail;
         notify += SendSMS;
 
-        notify("Привiт! Це сповiщення.");
+        notify("РџСЂРёРІiС‚! Р¦Рµ СЃРїРѕРІiС‰РµРЅРЅСЏ.");
     }
 }

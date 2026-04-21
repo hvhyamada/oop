@@ -47,6 +47,8 @@ class Program
 
         operation = Divide;
         Console.WriteLine($"Дiлення: {operation(x, y)}");
+
+        Console.ReadLine();
     }
 }
 
